@@ -1,4 +1,4 @@
 function greet(name) {
-return `Hello, ${name}!`;
+return `こんにちは、${name}さん！`;
 }
 module.exports = { greet };
